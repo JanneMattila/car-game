@@ -24,6 +24,7 @@ function TouchControls() {
           className="touch-btn steer-left"
           onTouchStart={handleLeftStart}
           onTouchEnd={handleLeftEnd}
+          onTouchCancel={handleLeftEnd}
           onMouseDown={handleLeftStart}
           onMouseUp={handleLeftEnd}
         >
@@ -33,6 +34,7 @@ function TouchControls() {
           className="touch-btn steer-right"
           onTouchStart={handleRightStart}
           onTouchEnd={handleRightEnd}
+          onTouchCancel={handleRightEnd}
           onMouseDown={handleRightStart}
           onMouseUp={handleRightEnd}
         >
@@ -46,6 +48,7 @@ function TouchControls() {
           className="touch-btn brake"
           onTouchStart={handleBrakeStart}
           onTouchEnd={handleBrakeEnd}
+          onTouchCancel={handleBrakeEnd}
           onMouseDown={handleBrakeStart}
           onMouseUp={handleBrakeEnd}
         >
@@ -55,6 +58,7 @@ function TouchControls() {
           className="touch-btn accelerate"
           onTouchStart={handleAccelerateStart}
           onTouchEnd={handleAccelerateEnd}
+          onTouchCancel={handleAccelerateEnd}
           onMouseDown={handleAccelerateStart}
           onMouseUp={handleAccelerateEnd}
         >
